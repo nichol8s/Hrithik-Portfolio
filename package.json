@@ -1,0 +1,38 @@
+{
+  "name": "frame-vision",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint app components data",
+    "typecheck": "tsc --noEmit",
+    "media:sync": "node scripts/sync-media.mjs",
+    "test:e2e": "playwright test",
+    "capture:phase7": "node scripts/phase7-capture.mjs",
+    "capture:phase8": "node scripts/phase8-record.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5",
+    "@fontsource/barlow-condensed": "^5",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.15.1",
+    "lucide-react": "^0.577.0",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

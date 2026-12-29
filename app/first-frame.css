@@ -1,0 +1,369 @@
+/* ============================================================================
+   PHASE 10 — THE FIRST FRAME
+   Pure typography-driven editorial opening sequence (zero 3D camera, zero HUD).
+   ============================================================================ */
+
+.p10-intro,
+html[data-intro] .first-frame.p10-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 240 !important;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  pointer-events: auto;
+  color: #f1eee5;
+  animation: intro-failsafe 0s 8s forwards;
+}
+
+.p10-intro:focus {
+  outline: none;
+}
+
+.p10-bg {
+  position: absolute;
+  inset: 0;
+  background: #0b0c0a;
+  z-index: 1;
+}
+
+.p10-grain {
+  position: absolute;
+  inset: 0;
+  background: url("/grain.svg");
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 18;
+}
+
+/* Keep fixed camera stage cleanly underneath the opaque intro overlay */
+html[data-intro] .camera-narrative-stage {
+  z-index: 60 !important;
+}
+
+/* Stage 1: Editorial colour-field opening cuts */
+.p10-cuts {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+.p10-cut {
+  position: absolute;
+  will-change: transform, clip-path, opacity;
+}
+.p10-cut-1 {
+  left: 0;
+  right: 0;
+  top: 22%;
+  height: 22%;
+  background: #f1eee5;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+.p10-cut-2 {
+  left: 56%;
+  top: 0;
+  width: 24%;
+  height: 100%;
+  background: #e8a54b;
+  transform-origin: bottom center;
+  transform: scaleY(0);
+}
+.p10-cut-3 {
+  left: 0;
+  right: 0;
+  bottom: 18%;
+  height: 34%;
+  background: #3d4832;
+}
+.p10-cut-4 {
+  inset: 14% 12%;
+  background: #1b1f18;
+  border: 1px solid rgba(232, 165, 75, 0.35);
+}
+
+/* Stage 2: Creative rhythm — SEE. / THINK. / CREATE. / COMMUNICATE. */
+.p10-beats {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+}
+.p10-beat {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  visibility: hidden;
+  opacity: 0;
+  padding: 24px;
+  will-change: clip-path, opacity;
+}
+.p10-beat-1 {
+  background: #121510;
+  color: #f1eee5;
+}
+.p10-beat-2 {
+  background: #f1eee5;
+  color: #141810;
+}
+.p10-beat-3 {
+  background: #e8a54b;
+  color: #10120e;
+}
+.p10-beat-4 {
+  background: #36402c;
+  color: #f1eee5;
+}
+.p10-beat-word {
+  font-family: var(--display), "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 11vw, 9.8rem);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  text-align: center;
+  will-change: transform, letter-spacing;
+}
+.p10-beat-4 .p10-beat-word {
+  font-size: clamp(2.15rem, 8.2vw, 7.6rem);
+}
+
+/* Stage 3: Converging editorial frames */
+.p10-converge {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.p10-tile {
+  position: absolute;
+  will-change: transform, opacity;
+}
+.p10-tile-ivory {
+  width: min(36vw, 420px);
+  height: min(26vh, 210px);
+  background: #f1eee5;
+}
+.p10-tile-amber {
+  width: min(30vw, 340px);
+  height: min(28vh, 230px);
+  background: #e8a54b;
+}
+.p10-tile-olive {
+  width: min(34vw, 390px);
+  height: min(22vh, 180px);
+  background: #46513b;
+}
+.p10-tile-charcoal {
+  width: min(44vw, 520px);
+  height: min(32vh, 280px);
+  background: #1b2018;
+  border: 1px solid rgba(241, 238, 229, 0.22);
+}
+.p10-echo-bar {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  height: 1px;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+.p10-echo-1 { top: 44%; background: #f1eee5; }
+.p10-echo-2 { top: 50%; background: #e8a54b; }
+.p10-echo-3 { top: 56%; background: #6b7958; }
+
+/* Stage 4: Optical-center signature title reveal */
+.p10-signature {
+  position: relative;
+  z-index: 14;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  visibility: hidden;
+  opacity: 0;
+  padding-inline: 24px;
+  width: 100%;
+  max-width: 1200px;
+}
+.p10-sig-mask {
+  overflow: hidden;
+  padding-inline: 6px;
+}
+.p10-name-first,
+.p10-name-last {
+  display: block;
+  font-family: var(--display), "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.4rem, 11.4vw, 9.6rem);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  will-change: transform, opacity;
+}
+.p10-name-first {
+  color: #f1eee5;
+}
+.p10-name-last {
+  color: #e8a54b;
+}
+.p10-dot {
+  color: #e8a54b;
+}
+.p10-sig-rule {
+  width: min(220px, 46vw);
+  height: 1px;
+  background: rgba(241, 238, 229, 0.28);
+  margin: 22px 0 18px;
+  transform-origin: center;
+  transform: scaleX(0);
+}
+.p10-sig-role {
+  font-family: var(--body), "Inter", sans-serif;
+  font-size: clamp(0.62rem, 1.05vw, 0.8rem);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(241, 238, 229, 0.78);
+  margin: 0;
+  will-change: transform, opacity, letter-spacing;
+}
+
+/* Reduced-motion clean centered alternative */
+.p10-reduced-title {
+  position: relative;
+  z-index: 16;
+  text-align: center;
+  padding-inline: 24px;
+}
+.p10-reduced-name {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--display), "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 10vw, 7.6rem);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+}
+.p10-reduced-title p {
+  font-size: clamp(0.62rem, 1vw, 0.78rem);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(241, 238, 229, 0.78);
+  margin-top: 18px;
+}
+
+/* Stage 5: Split editorial shutter reveal into preloaded homepage */
+.p10-shutter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50.5%;
+  background: #0b0c0a;
+  z-index: 12;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+.p10-shutter-top {
+  top: 0;
+  border-bottom: 1px solid rgba(232, 165, 75, 0.25);
+}
+.p10-shutter-bottom {
+  bottom: 0;
+  border-top: 1px solid rgba(232, 165, 75, 0.25);
+}
+
+/* Controls — restrained, accessible, unobtrusive */
+.p10-controls {
+  position: absolute;
+  right: var(--edge);
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.p10-controls button {
+  background: none;
+  border: 0;
+  padding: 10px 0;
+  cursor: pointer;
+  font-family: var(--body), "Inter", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(241, 238, 229, 0.86);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+  transition: color 0.2s ease;
+}
+.p10-controls button:hover {
+  color: #e8a54b;
+}
+.p10-ctrl-skip {
+  color: #f1eee5 !important;
+  font-weight: 500;
+}
+
+/* Mobile-tuned art direction */
+@media (max-width: 767px) {
+  .p10-beat-word {
+    font-size: clamp(2.8rem, 15vw, 4.6rem);
+  }
+  .p10-beat-4 .p10-beat-word {
+    font-size: clamp(1.9rem, 10.6vw, 3.2rem);
+  }
+  .p10-name-first,
+  .p10-name-last {
+    font-size: clamp(3.15rem, 16.5vw, 5.2rem);
+  }
+  .p10-sig-role {
+    font-size: 9px;
+    letter-spacing: 0.16em !important;
+    line-height: 1.7;
+    max-width: 30ch;
+  }
+  .p10-sig-rule {
+    width: 140px;
+    margin: 18px 0 14px;
+  }
+  .p10-tile-ivory { width: 64vw; height: 22vh; }
+  .p10-tile-amber { width: 56vw; height: 24vh; }
+  .p10-tile-olive { width: 60vw; height: 18vh; }
+  .p10-tile-charcoal { width: 72vw; height: 26vh; }
+  .p10-controls {
+    right: 24px;
+    bottom: 18px;
+    gap: 18px;
+  }
+  .p10-controls button {
+    font-size: 9px;
+  }
+}
+
+/* Guarantee zero bleed of homepage title or header while Phase 10 intro owns the viewport */
+html[data-intro] .creator-name,
+html[data-intro] .frame-header {
+  visibility: hidden !important;
+}
+
+@media (max-width: 359px) {
+  .p10-beat-4 .p10-beat-word {
+    font-size: 1.75rem;
+  }
+  .p10-name-first,
+  .p10-name-last {
+    font-size: 2.9rem;
+  }
+  .p10-sig-role {
+    font-size: 8px;
+    letter-spacing: 0.13em !important;
+  }
+}

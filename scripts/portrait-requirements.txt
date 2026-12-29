@@ -1,0 +1,4 @@
+rembg[cpu]==2.0.98
+pymatting==1.1.16
+Pillow==13.0.0
+numpy==2.5.5

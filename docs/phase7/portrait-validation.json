@@ -1,0 +1,38 @@
+{
+  "hrithik-cutout.png": {
+    "size": [
+      1231,
+      920
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "bytes": 1083448
+  },
+  "hrithik-cutout.webp": {
+    "size": [
+      1231,
+      920
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "bytes": 179484
+  },
+  "hrithik-cutout-mono.webp": {
+    "size": [
+      1231,
+      920
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "bytes": 156238
+  }
+}

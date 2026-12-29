@@ -1,0 +1,287 @@
+/* PHASE 6 — THE FIRST EXPOSURE (4.4s Studio Ident Opening) */
+.exposure-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: #050605;
+  color: #f2eee5;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  transition: opacity 0.72s cubic-bezier(.16, 1, .3, 1);
+}
+
+.exposure-intro[data-stage="exit"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Narrow warm amber light beam */
+.exp-beam {
+  position: absolute;
+  top: 50%;
+  left: -20%;
+  width: 140%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(244, 163, 64, 0.9) 45%, #fff6e0 50%, rgba(100, 214, 210, 0.7) 58%, transparent 100%);
+  transform: translateY(-50%) scaleX(0);
+  box-shadow: 0 0 28px rgba(244, 163, 64, 0.55);
+  transition: transform 0.72s cubic-bezier(.16, 1, .3, 1), opacity 0.6s ease;
+}
+.exposure-intro[data-stage="beam"] .exp-beam {
+  transform: translateY(-50%) scaleX(1);
+  opacity: 1;
+}
+.exposure-intro[data-stage="lens"] .exp-beam,
+.exposure-intro[data-stage="aperture"] .exp-beam {
+  transform: translateY(-50%) scaleX(1.05);
+  opacity: 0.48;
+}
+.exposure-intro[data-stage="title"] .exp-beam,
+.exposure-intro[data-stage="exit"] .exp-beam,
+.exposure-intro[data-stage="reduced"] .exp-beam {
+  transform: translateY(72px) scaleX(0.6);
+  opacity: 0.25;
+}
+
+/* Subtle cyan optical reflection wash */
+.exp-flare-cyan {
+  position: absolute;
+  width: min(80vw, 720px);
+  height: min(80vw, 720px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 163, 64, 0.16) 0%, rgba(100, 214, 210, 0.08) 42%, transparent 72%);
+  transform: scale(0.4);
+  opacity: 0;
+  transition: transform 1.1s cubic-bezier(.16, 1, .3, 1), opacity 0.9s ease;
+  pointer-events: none;
+}
+.exposure-intro[data-stage="lens"] .exp-flare-cyan,
+.exposure-intro[data-stage="aperture"] .exp-flare-cyan,
+.exposure-intro[data-stage="title"] .exp-flare-cyan {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Mechanical 8-blade iris & optical lens calibration rings */
+.exp-optics {
+  position: absolute;
+  width: min(86vw, 440px);
+  height: min(86vw, 440px);
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transform: scale(0.72) rotate(-24deg);
+  transition: transform 0.95s cubic-bezier(.16, 1, .3, 1), opacity 0.65s ease;
+  pointer-events: none;
+}
+.exp-rings-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.exp-ring-outer {
+  fill: none;
+  stroke: rgba(242, 238, 229, 0.22);
+  stroke-width: 1.2;
+}
+.exp-ring-dash {
+  fill: none;
+  stroke: rgba(100, 214, 210, 0.45);
+  stroke-width: 1;
+  stroke-dasharray: 6 10;
+}
+.exp-ring-amber {
+  fill: none;
+  stroke: rgba(244, 163, 64, 0.65);
+  stroke-width: 1.4;
+}
+.exp-tick {
+  stroke: #f4a340;
+  stroke-width: 1.6;
+}
+.exp-blades {
+  transform-box: view-box;
+  transform-origin: 200px 200px;
+  transform: rotate(0deg) scale(1);
+  transition: transform 0.95s cubic-bezier(.16, 1, .3, 1), opacity 0.65s ease;
+}
+.exp-blade {
+  fill: #151914;
+  stroke: rgba(244, 163, 64, 0.28);
+  stroke-width: 1;
+}
+
+.exposure-intro[data-stage="lens"] .exp-optics {
+  opacity: 1;
+  transform: scale(1) rotate(0deg);
+}
+.exposure-intro[data-stage="aperture"] .exp-optics {
+  opacity: 1;
+  transform: scale(1.06) rotate(12deg);
+}
+.exposure-intro[data-stage="aperture"] .exp-blades {
+  transform: rotate(38deg) scale(1.65);
+  opacity: 0;
+}
+.exposure-intro[data-stage="title"] .exp-optics {
+  opacity: 0.45;
+  transform: scale(1.38) rotate(24deg);
+}
+.exposure-intro[data-stage="title"] .exp-blades,
+.exposure-intro[data-stage="exit"] .exp-blades {
+  opacity: 0;
+}
+.exposure-intro[data-stage="exit"] .exp-optics {
+  opacity: 0;
+  transform: scale(2.4) rotate(40deg);
+}
+
+/* Real portrait revealed through optical center */
+.exp-portrait {
+  position: absolute;
+  width: min(74vw, 390px);
+  aspect-ratio: 3 / 2;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 163, 64, 0.55);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  clip-path: circle(0% at 50% 50%);
+  transform: scale(1.12);
+  transition: clip-path 0.92s cubic-bezier(.16, 1, .3, 1), opacity 0.65s ease, transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+.exp-portrait img {
+  object-fit: cover;
+  object-position: 48% 18%;
+}
+.exp-portrait-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 42%, transparent 40%, rgba(16, 18, 15, 0.55) 100%);
+}
+.exposure-intro[data-stage="aperture"] .exp-portrait {
+  opacity: 1;
+  clip-path: circle(78% at 50% 50%);
+  transform: scale(1);
+}
+.exposure-intro[data-stage="title"] .exp-portrait {
+  opacity: 0.34;
+  clip-path: circle(82% at 50% 50%);
+  transform: scale(1.06);
+}
+.exposure-intro[data-stage="exit"] .exp-portrait {
+  opacity: 0;
+  clip-path: circle(120% at 50% 50%);
+  transform: scale(1.18);
+}
+
+/* Kinetic masked title reveal */
+.exp-title {
+  position: relative;
+  z-index: 4;
+  text-align: center;
+  padding: 20px;
+  pointer-events: none;
+}
+.exp-line-mask {
+  overflow: hidden;
+}
+.exp-title h2 {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.5rem, 6.8vw, 5.8rem);
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  color: #f2eee5;
+  margin: 0;
+  transform: translateY(115%);
+  transition: transform 0.72s cubic-bezier(.16, 1, .3, 1);
+}
+.exp-title p {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #64d6d2;
+  margin-top: 14px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.95);
+  transform: translateY(130%);
+  transition: transform 0.65s 0.08s cubic-bezier(.16, 1, .3, 1);
+}
+.exposure-intro[data-stage="title"] .exp-title h2,
+.exposure-intro[data-stage="title"] .exp-title p,
+.exposure-intro[data-stage="exit"] .exp-title h2,
+.exposure-intro[data-stage="exit"] .exp-title p,
+.exposure-intro[data-stage="reduced"] .exp-title h2,
+.exposure-intro[data-stage="reduced"] .exp-title p {
+  transform: translateY(0%);
+}
+
+/* Controls */
+.exp-controls {
+  position: absolute;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.exp-btn {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(242, 238, 229, 0.24);
+  background: rgba(16, 18, 15, 0.7);
+  color: #f2eee5;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+.exp-btn:hover {
+  border-color: #f4a340;
+  color: #f4a340;
+}
+
+/* Scroll reveal helper */
+[data-inview] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.68s cubic-bezier(.16, 1, .3, 1), transform 0.68s cubic-bezier(.16, 1, .3, 1);
+}
+[data-inview="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Closing shutter-blade strip */
+.shutter-strip {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  height: 10px;
+  width: 100%;
+  background: #050605;
+  overflow: hidden;
+}
+.shutter-strip span {
+  border-right: 1px solid rgba(244, 163, 64, 0.25);
+  background: linear-gradient(90deg, rgba(244, 163, 64, 0.08), transparent);
+}
+.shutter-strip span:nth-child(odd) {
+  background: linear-gradient(90deg, rgba(100, 214, 210, 0.08), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-blades,
+  .exp-ring-dash,
+  .exp-flare-cyan {
+    transition: none;
+  }
+  [data-inview] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

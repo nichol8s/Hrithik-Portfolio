@@ -1,0 +1,18 @@
+{
+  "buildId": "QnUDdZjOxGRxwbuOH2m1P",
+  "preview": "http://localhost:3001",
+  "mediaSync": "passed",
+  "lint": "passed, zero warnings",
+  "typecheck": "passed",
+  "build": "passed",
+  "playwright": {
+    "passed": 14,
+    "failed": 0,
+    "elapsed": "1.8m"
+  },
+  "screenshotCount": 81,
+  "physicalDeviceBenchmarks": "not performed",
+  "committed": false,
+  "pushed": false,
+  "deployed": false
+}

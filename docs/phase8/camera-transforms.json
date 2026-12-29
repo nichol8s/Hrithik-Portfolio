@@ -1,0 +1,2561 @@
+[
+  {
+    "width": 1440,
+    "label": "runtime",
+    "details": {
+      "reducedOS": false,
+      "motion": "full",
+      "serviceWorkers": [],
+      "canvasSize": {
+        "width": 1429,
+        "height": 900
+      },
+      "storedMotion": "full"
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-300",
+    "timeSec": 2.861,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.074898,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.95,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 2.0425,
+      "panelLeft": -1.14,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-900",
+    "timeSec": 3.404,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.202041,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.6521981952144393,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 1.4022261197110446,
+      "panelLeft": -0.7826378342573271,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-1600",
+    "timeSec": 4.086,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.329796,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.1149939594979402,
+        -0.7599516759835216,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.005941546298801559,
+      "aperture": 0.922642615509079,
+      "focus": 0.12014497204943521,
+      "frontGlass": 0.012774324542423351,
+      "panelLeft": -0.00712985555856187,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-2300",
+    "timeSec": 4.819,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.482857,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.027588772246558854,
+        -0.0607101779724708,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.43995464858176014,
+      "focus": 2.2178694660825875,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-2900",
+    "timeSec": 5.477,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.606939,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-3800",
+    "timeSec": 6.343,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.793878,
+      "position": [
+        0.1571492733002708,
+        0,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        -0.10671047556538497,
+        -0.004302841756668749
+      ],
+      "scale": 0.9094340532188905,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "intro-4700",
+    "timeSec": 7.208,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.953878,
+      "position": [
+        1.9470757640080756,
+        0,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        -0.5750744125298165,
+        -0.02318848437620228
+      ],
+      "scale": 1.082834982239178,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "hero",
+    "timeSec": 7.436,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.2129577187783434,
+        0.01603611669437956,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6008603053284247,
+        -0.025
+      ],
+      "scale": 1.1483455210864086,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.027825391086683054,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "fresh-intro-end",
+    "timeSec": 7.443
+  },
+  {
+    "width": 1440,
+    "label": "renderer",
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "width": 1440,
+    "label": "refresh-assembly",
+    "timeSec": 8.957,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.128571,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.9457865911236364,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 2.033441170915818,
+      "panelLeft": -1.1349439093483635,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "scroll-start",
+    "timeSec": 13.354
+  },
+  {
+    "width": 1440,
+    "label": "power-on",
+    "timeSec": 14.786,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.2129577187783434,
+        0.009164014397676846,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6000346275516255,
+        -0.025
+      ],
+      "scale": 1.1483455210864086,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.03227180819584743,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "focus-turn",
+    "timeSec": 16.532,
+    "scrollY": 288,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.34782608695652173,
+      "position": [
+        0.490171862587954,
+        0.4268162763414413,
+        0
+      ],
+      "rotation": [
+        0.017720062464042084,
+        -0.13733048409632614,
+        0
+      ],
+      "scale": 1.0328586487489004,
+      "explode": 0,
+      "aperture": 0.6270882082710024,
+      "focus": 1.0782608695652174,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "focus-close",
+    "timeSec": 18.303,
+    "scrollY": 540,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.6521739130434783,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.6270882082710024,
+      "focus": 2.0217391304347827,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "optical-reveal",
+    "timeSec": 20.152,
+    "scrollY": 702.4000244140625,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.848309208229544,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.8073389009177719,
+      "focus": 2.6297585455115864,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "about",
+    "timeSec": 21.601,
+    "scrollY": 830.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "focus",
+      "progress": 0.8879227200568011,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.8551542552664684,
+      "focus": 2.7525604321760833,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "deconstruct-start",
+    "timeSec": 23.019,
+    "scrollY": 2674.39990234375,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.162695120050382,
+      "position": [
+        -3.727570530328125,
+        -1.0142424998932114,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.655792926411084,
+        -0.03
+      ],
+      "scale": 0.70098626618556,
+      "explode": 0.14654835613394207,
+      "aperture": 0.9,
+      "focus": 0.325390240100764,
+      "frontGlass": 0.31507896568797544,
+      "panelLeft": -0.17585802736073047,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "deconstruct-open",
+    "timeSec": 24.448,
+    "scrollY": 3174.39990234375,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.7237127753965269,
+      "position": [
+        -3.727570530328125,
+        -0.2017970943970097,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.7792168105872359,
+        -0.03
+      ],
+      "scale": 0.70098626618556,
+      "explode": 0.8443860744578212,
+      "aperture": 0.9,
+      "focus": 1.4474255507930538,
+      "frontGlass": 1.8154300600843156,
+      "panelLeft": -1.0132632893493854,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "process",
+    "timeSec": 25.886,
+    "scrollY": 4105.60009765625,
+    "act": "process",
+    "opacity": "1",
+    "pose": {
+      "act": "process",
+      "progress": 0.13221830041105118,
+      "position": [
+        -3.4790658283062497,
+        -0.8460422062320982,
+        0
+      ],
+      "rotation": [
+        0.18,
+        -0.7893084244032952,
+        -0.025
+      ],
+      "scale": 0.6542538484398559,
+      "explode": 0.9865244312097233,
+      "aperture": 0.65,
+      "focus": 2.3173239209865226,
+      "frontGlass": 2.121027527100905,
+      "panelLeft": -1.1838293174516679,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "process-steps",
+    "timeSec": 27.341,
+    "scrollY": 4840.7998046875,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "process",
+      "progress": 0.7290875118450406,
+      "position": [
+        -3.4790658283062497,
+        4.991838908580626,
+        0
+      ],
+      "rotation": [
+        0.18,
+        0.028760888631191528,
+        -0.025
+      ],
+      "scale": 0.6542538484398559,
+      "explode": 0.44628997920581703,
+      "aperture": 0.65,
+      "focus": 3.7498100284280973,
+      "frontGlass": 0.9595234552925066,
+      "panelLeft": -0.5355479750469804,
+      "triangles": 5236,
+      "calls": 2
+    }
+  },
+  {
+    "width": 1440,
+    "label": "capture",
+    "timeSec": 28.798,
+    "scrollY": 5742.39990234375,
+    "act": "capture",
+    "opacity": "1",
+    "pose": {
+      "act": "capture",
+      "progress": 0.1631044452327115,
+      "position": [
+        3.0703222607176492,
+        0.8729007451474377,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.19723807185261036,
+        -0.025
+      ],
+      "scale": 0.654640576784613,
+      "explode": 0.30079462312564,
+      "aperture": 0.7070865558314491,
+      "focus": 4.563104445232712,
+      "frontGlass": 0.6467084397201259,
+      "panelLeft": -0.360953547750768,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "work",
+    "timeSec": 30.251,
+    "scrollY": 6072,
+    "act": "capture",
+    "opacity": "1",
+    "pose": {
+      "act": "capture",
+      "progress": 0.5329013576606547,
+      "position": [
+        3.0703222607176492,
+        3.6032266377060034,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.04423014236948947,
+        -0.025
+      ],
+      "scale": 0.654640576784613,
+      "explode": 0.17169418262425673,
+      "aperture": 0.8365154751812292,
+      "focus": 4.932901357660655,
+      "frontGlass": 0.36914249264215193,
+      "panelLeft": -0.20603301914910807,
+      "triangles": 111241,
+      "calls": 54
+    }
+  },
+  {
+    "width": 1440,
+    "label": "develop",
+    "timeSec": 31.67,
+    "scrollY": 7173.60009765625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "capture",
+      "progress": 0.5804723119674917,
+      "position": [
+        3.0703222607176492,
+        3.9544578241020933,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.0217068083573648,
+        -0.025
+      ],
+      "scale": 0.654640576784613,
+      "explode": 0.15269011955152653,
+      "aperture": 0.8531653091886221,
+      "focus": 4.9804723119674925,
+      "frontGlass": 0.32828375703578205,
+      "panelLeft": -0.18322814346183183,
+      "triangles": 104861,
+      "calls": 50
+    }
+  },
+  {
+    "width": 1440,
+    "label": "practice",
+    "timeSec": 33.084,
+    "scrollY": 8228.7998046875,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "capture",
+      "progress": 0.5804723119674917,
+      "position": [
+        3.0703222607176492,
+        3.9544578241020933,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.0217068083573648,
+        -0.025
+      ],
+      "scale": 0.654640576784613,
+      "explode": 0.15269011955152653,
+      "aperture": 0.8531653091886221,
+      "focus": 4.9804723119674925,
+      "frontGlass": 0.32828375703578205,
+      "panelLeft": -0.18322814346183183,
+      "triangles": 104861,
+      "calls": 50
+    }
+  },
+  {
+    "width": 1440,
+    "label": "final-frame",
+    "timeSec": 34.506,
+    "scrollY": 9378.400390625,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 0.965707058376736,
+      "position": [
+        4.608628113230808,
+        -0.4636673432212577,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.638827897553782,
+        -0.025
+      ],
+      "scale": 0.5391157691167401,
+      "explode": 0.0022407840883579278,
+      "aperture": 1,
+      "focus": 0.03429294162326402,
+      "frontGlass": 0.004817685789969544,
+      "panelLeft": -0.002688940906029513,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "contact",
+    "timeSec": 35.928,
+    "scrollY": 9378.400390625,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 0.965707058376736,
+      "position": [
+        4.608628113230808,
+        -0.4636673432212577,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.638827897553782,
+        -0.025
+      ],
+      "scale": 0.5391157691167401,
+      "explode": 0.0022407840883579278,
+      "aperture": 1,
+      "focus": 0.03429294162326402,
+      "frontGlass": 0.004817685789969544,
+      "panelLeft": -0.002688940906029513,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reverse-start",
+    "timeSec": 35.93
+  },
+  {
+    "width": 1440,
+    "label": "reverse-process",
+    "timeSec": 44.54,
+    "scrollY": 4105.60009765625,
+    "act": "process",
+    "opacity": "1",
+    "pose": {
+      "act": "process",
+      "progress": 0.13221830041105118,
+      "position": [
+        -3.4790658283062497,
+        -0.8460422062320982,
+        0
+      ],
+      "rotation": [
+        0.18,
+        -0.7893084244032952,
+        -0.025
+      ],
+      "scale": 0.6542538484398559,
+      "explode": 0.9865244312097233,
+      "aperture": 0.65,
+      "focus": 2.3173239209865226,
+      "frontGlass": 2.121027527100905,
+      "panelLeft": -1.1838293174516679,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reverse-deconstruct-open",
+    "timeSec": 45.689,
+    "scrollY": 3174.39990234375,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.7237127753965269,
+      "position": [
+        -3.727570530328125,
+        -0.2017970943970097,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.7792168105872359,
+        -0.03
+      ],
+      "scale": 0.70098626618556,
+      "explode": 0.8443860744578212,
+      "aperture": 0.9,
+      "focus": 1.4474255507930538,
+      "frontGlass": 1.8154300600843156,
+      "panelLeft": -1.0132632893493854,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reverse-about",
+    "timeSec": 47.903,
+    "scrollY": 830.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "craft",
+      "progress": 0,
+      "position": [
+        -3.727570530328125,
+        -3.33879187712161,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.62,
+        -0.03
+      ],
+      "scale": 0.70098626618556,
+      "explode": 0.08,
+      "aperture": 0.9,
+      "focus": 0,
+      "frontGlass": 0.172,
+      "panelLeft": -0.096,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reverse-focus-close",
+    "timeSec": 50.125,
+    "scrollY": 540,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.6521739130434783,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.6270882082710024,
+      "focus": 2.0217391304347827,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reverse-power-on",
+    "timeSec": 52.334,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.2129577187783434,
+        0.015075958173032172,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6037281661080135,
+        -0.025
+      ],
+      "scale": 1.1483455210864086,
+      "explode": 0,
+      "aperture": 1,
+      "focus": -0.0063198591373105645,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "runtime",
+    "details": {
+      "reducedOS": false,
+      "motion": "full",
+      "serviceWorkers": [],
+      "canvasSize": {
+        "width": 390,
+        "height": 844
+      },
+      "storedMotion": "full"
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-300",
+    "timeSec": 1.455,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.061429,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.95,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 2.0425,
+      "panelLeft": -1.14,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-900",
+    "timeSec": 1.999,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.188776,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.7295183444509667,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 1.5684644405695785,
+      "panelLeft": -0.8754220133411601,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-1600",
+    "timeSec": 2.689,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.316122,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.11846764050578226,
+        -0.7877411240462582,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.03114411513776405,
+      "aperture": 1,
+      "focus": 0.03677662786122565,
+      "frontGlass": 0.0669598475461927,
+      "panelLeft": -0.03737293816531686,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-2300",
+    "timeSec": 3.395,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.469184,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.033541083973356575,
+        -0.10832867178685257,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.3988696430985681,
+      "focus": 2.075013984639442,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-2900",
+    "timeSec": 4.044,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.595918,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 109333,
+      "calls": 52
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-3800",
+    "timeSec": 4.909,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.777551,
+      "position": [
+        0.00006313389650043181,
+        -0.04928662968763121,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        -0.0678110150934955,
+        -0.002734315124737722
+      ],
+      "scale": 0.9172553544495362,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 109709,
+      "calls": 54
+    }
+  },
+  {
+    "width": 390,
+    "label": "intro-4700",
+    "timeSec": 5.792,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.955306,
+      "position": [
+        0.001677900340302351,
+        -1.3098835539901565,
+        0
+      ],
+      "rotation": [
+        0.020000000000000004,
+        -0.5776521322662335,
+        -0.023292424688154578
+      ],
+      "scale": 0.7759903988214252,
+      "explode": 0,
+      "aperture": 0.9999999999999999,
+      "focus": 2.4,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "hero",
+    "timeSec": 6.099,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        0.0019025469882465122,
+        -1.4689630674507292,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.600982965607257,
+        -0.025
+      ],
+      "scale": 0.8024365173399216,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.02750978366064259,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "fresh-intro-end",
+    "timeSec": 6.101
+  },
+  {
+    "width": 390,
+    "label": "renderer",
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "width": 390,
+    "label": "refresh-assembly",
+    "timeSec": 7.645,
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.136122,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.9354425848049316,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 2.011201557330603,
+      "panelLeft": -1.1225311017659179,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "scroll-start",
+    "timeSec": 12.062
+  },
+  {
+    "width": 390,
+    "label": "power-on",
+    "timeSec": 13.48,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        0.0019025469882465122,
+        -1.4761728696949283,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6000384632281922,
+        -0.025
+      ],
+      "scale": 0.8024365173399216,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.032302693063477654,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "focus-turn",
+    "timeSec": 15.233,
+    "scrollY": 270.3999938964844,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.3482381953128018,
+      "position": [
+        0.0004194251578458916,
+        0.2396395895380926,
+        0
+      ],
+      "rotation": [
+        0.017636364744187727,
+        -0.13668182676745488,
+        0
+      ],
+      "scale": 0.9564462294959356,
+      "explode": 0,
+      "aperture": 0.6268383539945537,
+      "focus": 1.0795384054696857,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "focus-close",
+    "timeSec": 17.006,
+    "scrollY": 506.3999938964844,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.6521739051829852,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.6270882034993568,
+      "focus": 2.0217391060672543,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 110133,
+      "calls": 56
+    }
+  },
+  {
+    "width": 390,
+    "label": "optical-reveal",
+    "timeSec": 18.739,
+    "scrollY": 658.4000244140625,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.8479291474526871,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.8068934334576461,
+      "focus": 2.62858035710333,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 109333,
+      "calls": 52
+    }
+  },
+  {
+    "width": 390,
+    "label": "about",
+    "timeSec": 20.148,
+    "scrollY": 774.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "focus",
+      "progress": 0.8912013187718937,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.8592224758838307,
+      "focus": 2.7627240881928703,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 109333,
+      "calls": 52
+    }
+  },
+  {
+    "width": 390,
+    "label": "deconstruct-start",
+    "timeSec": 21.598,
+    "scrollY": 2749.60009765625,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.8816646896832362,
+      "position": [
+        0.0021022417537752552,
+        0.3613195396945118,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.813966231730312,
+        -0.03
+      ],
+      "scale": 0.5240306878073624,
+      "explode": 0.9836261546493926,
+      "aperture": 0.9,
+      "focus": 1.7633293793664724,
+      "frontGlass": 2.114796232496194,
+      "panelLeft": -1.180351385579271,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "deconstruct-open",
+    "timeSec": 23.01,
+    "scrollY": 3039.199951171875,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 1,
+      "position": [
+        0.0021022417537752552,
+        3.313030319725746,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.84,
+        -0.03
+      ],
+      "scale": 0.5240306878073624,
+      "explode": 1.02,
+      "aperture": 0.9,
+      "focus": 2,
+      "frontGlass": 2.193,
+      "panelLeft": -1.224,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "process",
+    "timeSec": 24.434,
+    "scrollY": 4411.2001953125,
+    "act": "process",
+    "opacity": "1",
+    "pose": {
+      "act": "process",
+      "progress": 0.0728719823708675,
+      "position": [
+        0.0019620923035235716,
+        0.29049948884663646,
+        0
+      ],
+      "rotation": [
+        0.18,
+        -0.823933548723978,
+        -0.025
+      ],
+      "scale": 0.48909530862020484,
+      "explode": 1.0093900793460233,
+      "aperture": 0.65,
+      "focus": 2.174892757690082,
+      "frontGlass": 2.17018867059395,
+      "panelLeft": -1.211268095215228,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "process-steps",
+    "timeSec": 25.863,
+    "scrollY": 5439.2001953125,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "process",
+      "progress": 0.2539431843172826,
+      "position": [
+        0.0019620923035235716,
+        3.387893378829648,
+        0
+      ],
+      "rotation": [
+        0.18,
+        -0.6696481602447382,
+        -0.025
+      ],
+      "scale": 0.48909530862020484,
+      "explode": 0.907503502048412,
+      "aperture": 0.65,
+      "focus": 2.609463642361478,
+      "frontGlass": 1.9511325294040858,
+      "panelLeft": -1.0890042024580944,
+      "triangles": 113873,
+      "calls": 57
+    }
+  },
+  {
+    "width": 390,
+    "label": "capture",
+    "timeSec": 27.282,
+    "scrollY": 6716,
+    "act": "capture",
+    "opacity": "1",
+    "pose": {
+      "act": "capture",
+      "progress": 0.12103466810227233,
+      "position": [
+        0.0017666507748003329,
+        -0.47214473175008564,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.20707135861724058,
+        -0.025
+      ],
+      "scale": 0.5132915032636532,
+      "explode": 0.30909145883329675,
+      "aperture": 0.6923621338357954,
+      "focus": 4.521034668102272,
+      "frontGlass": 0.664546636491588,
+      "panelLeft": -0.37090975059995607,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "work",
+    "timeSec": 28.707,
+    "scrollY": 7045.60009765625,
+    "act": "capture",
+    "opacity": "1",
+    "pose": {
+      "act": "capture",
+      "progress": 0.42498154311367,
+      "position": [
+        0.0017666507748003329,
+        2.4393402753147666,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.09573865992200745,
+        -0.025
+      ],
+      "scale": 0.5132915032636532,
+      "explode": 0.21515449430919378,
+      "aperture": 0.7987435400897845,
+      "focus": 4.824981543113671,
+      "frontGlass": 0.4625821627647666,
+      "panelLeft": -0.2581853931710325,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "develop",
+    "timeSec": 30.125,
+    "scrollY": 8306.400390625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "capture",
+      "progress": 0.4913777039012023,
+      "position": [
+        0.0017666507748003329,
+        3.0753442757418963,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.06413829187725004,
+        -0.025
+      ],
+      "scale": 0.5132915032636532,
+      "explode": 0.18849168377142972,
+      "aperture": 0.8219821963654208,
+      "focus": 4.8913777039012025,
+      "frontGlass": 0.4052571201085739,
+      "panelLeft": -0.22619002052571566,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "practice",
+    "timeSec": 31.544,
+    "scrollY": 9318.400390625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "capture",
+      "progress": 0.4913777039012023,
+      "position": [
+        0.0017666507748003329,
+        3.0753442757418963,
+        0
+      ],
+      "rotation": [
+        0.08,
+        0.06413829187725004,
+        -0.025
+      ],
+      "scale": 0.5132915032636532,
+      "explode": 0.18849168377142972,
+      "aperture": 0.8219821963654208,
+      "focus": 4.8913777039012025,
+      "frontGlass": 0.4052571201085739,
+      "panelLeft": -0.22619002052571566,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "final-frame",
+    "timeSec": 32.946,
+    "scrollY": 10961.599609375,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        0.4090539167168575,
+        -0.33449670444688734,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.3979983348382788,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "contact",
+    "timeSec": 34.383,
+    "scrollY": 11023.2001953125,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        0.4090539167168575,
+        0.25149676754497324,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.3979983348382788,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "reverse-start",
+    "timeSec": 34.386
+  },
+  {
+    "width": 390,
+    "label": "reverse-process",
+    "timeSec": 42.999,
+    "scrollY": 4411.2001953125,
+    "act": "process",
+    "opacity": "1",
+    "pose": {
+      "act": "process",
+      "progress": 0.0728719823708675,
+      "position": [
+        0.0019620923035235716,
+        0.29049948884663646,
+        0
+      ],
+      "rotation": [
+        0.18,
+        -0.823933548723978,
+        -0.025
+      ],
+      "scale": 0.48909530862020484,
+      "explode": 1.0093900793460233,
+      "aperture": 0.65,
+      "focus": 2.174892757690082,
+      "frontGlass": 2.17018867059395,
+      "panelLeft": -1.211268095215228,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "reverse-deconstruct-open",
+    "timeSec": 44.12,
+    "scrollY": 3039.199951171875,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 1,
+      "position": [
+        0.0021022417537752552,
+        3.313030319725746,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.84,
+        -0.03
+      ],
+      "scale": 0.5240306878073624,
+      "explode": 1.02,
+      "aperture": 0.9,
+      "focus": 2,
+      "frontGlass": 2.193,
+      "panelLeft": -1.224,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 390,
+    "label": "reverse-about",
+    "timeSec": 46.284,
+    "scrollY": 774.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "craft",
+      "progress": 0.15536139248671696,
+      "position": [
+        0.0021022417537752552,
+        -4.637019863817096,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.6541795063470778,
+        -0.03
+      ],
+      "scale": 0.5240306878073624,
+      "explode": 0.1410168293101037,
+      "aperture": 0.9,
+      "focus": 0.3107227849734339,
+      "frontGlass": 0.30318618301672295,
+      "panelLeft": -0.16922019517212444,
+      "triangles": 20758,
+      "calls": 14
+    }
+  },
+  {
+    "width": 390,
+    "label": "reverse-focus-close",
+    "timeSec": 48.467,
+    "scrollY": 506.3999938964844,
+    "act": "focus",
+    "opacity": "1",
+    "pose": {
+      "act": "focus",
+      "progress": 0.6521739051829852,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "explode": 0,
+      "aperture": 0.6270882034993568,
+      "focus": 2.0217391060672543,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 110133,
+      "calls": 56
+    }
+  },
+  {
+    "width": 390,
+    "label": "reverse-power-on",
+    "timeSec": 50.66,
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        0.0019025469882465122,
+        -1.4819281075592485,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6001350891195928,
+        -0.025
+      ],
+      "scale": 0.8024365173399216,
+      "explode": 0,
+      "aperture": 1,
+      "focus": -0.0181322799527368,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reduced-hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.2129577187783434,
+        0,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.62,
+        -0.025
+      ],
+      "scale": 1.1483455210864086,
+      "explode": 0,
+      "aperture": 1,
+      "triangles": 115585,
+      "calls": 60
+    }
+  },
+  {
+    "width": 1440,
+    "label": "reduced-os-explicit-full",
+    "scrollY": 0,
+    "act": "intro",
+    "opacity": "1",
+    "pose": {
+      "act": "intro",
+      "progress": 0.158367,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.12,
+        -0.8,
+        0
+      ],
+      "scale": 1,
+      "explode": 0.8733983881623816,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 1.8778065345491204,
+      "panelLeft": -1.0480780657948578,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1920,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.4730595770180233,
+        0.012433860707564316,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6108247854094384,
+        -0.025
+      ],
+      "scale": 1.1483455751677731,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.01177599476581349,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1920,
+    "label": "about",
+    "scrollY": 1010.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.4730595770180233,
+        0.012433860707564316,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6108247854094384,
+        -0.025
+      ],
+      "scale": 1.1483455751677731,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.01177599476581349,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1920,
+    "label": "craft",
+    "scrollY": 3044.800048828125,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.2448231501699634,
+      "position": [
+        -3.8808200646247255,
+        -0.6287489968982194,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.673861093037392,
+        -0.03
+      ],
+      "scale": 0.7256952848641788,
+      "explode": 0.22143852981450968,
+      "aperture": 0.9,
+      "focus": 0.4896463003399268,
+      "frontGlass": 0.47609283910119576,
+      "panelLeft": -0.2657262357774116,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1920,
+    "label": "contact",
+    "scrollY": 9669.599609375,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 0.8165614580867266,
+      "position": [
+        4.845572574340051,
+        -0.6687937411600104,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.6098747104949034,
+        -0.025
+      ],
+      "scale": 0.4492631409306167,
+      "explode": 0.057592465230331916,
+      "aperture": 1,
+      "focus": 0.18343854191327336,
+      "frontGlass": 0.12382380024521361,
+      "panelLeft": -0.0691109582763983,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1366,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.459282721927257,
+        0.011870197573330169,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113809149796208,
+        -0.025
+      ],
+      "scale": 1.1483247791931053,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011036271829089622,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1366,
+    "label": "about",
+    "scrollY": 698.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        2.459282721927257,
+        0.011870197573330169,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113809149796208,
+        -0.025
+      ],
+      "scale": 1.1483247791931053,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011036271829089622,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1366,
+    "label": "craft",
+    "scrollY": 2470.39990234375,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.12816816501978873,
+      "position": [
+        -4.14422683987581,
+        -1.211457251112347,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.6481969963043536,
+        -0.03
+      ],
+      "scale": 0.7791907693839619,
+      "explode": 0.12236615583828489,
+      "aperture": 0.9,
+      "focus": 0.25633633003957745,
+      "frontGlass": 0.2630872350523125,
+      "panelLeft": -0.14683938700594187,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 1366,
+    "label": "contact",
+    "scrollY": 9247.2001953125,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        5.121999010603463,
+        0.04090219206167962,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.6317762919336799,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 768,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        0.9825230722851429,
+        -0.9567069447404866,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6107826047330472,
+        -0.025
+      ],
+      "scale": 1.0099825549977384,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011832338197105661,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 768,
+    "label": "about",
+    "scrollY": 954.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        0.9825230722851429,
+        -0.9567069447404866,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6107826047330472,
+        -0.025
+      ],
+      "scale": 1.0099825549977384,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011832338197105661,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 768,
+    "label": "craft",
+    "scrollY": 3167.199951171875,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.24689882911617597,
+      "position": [
+        -1.7261427717013327,
+        -0.7094429099894887,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.6743177424055588,
+        -0.03
+      ],
+      "scale": 0.3356590634498007,
+      "explode": 0.22360912819872192,
+      "aperture": 0.9,
+      "focus": 0.49379765823235194,
+      "frontGlass": 0.4807596256272521,
+      "panelLeft": -0.2683309538384663,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 768,
+    "label": "contact",
+    "scrollY": 10138.400390625,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 0.8838112245906482,
+      "position": [
+        2.127376254287742,
+        -0.22140174439767252,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.6272967714860598,
+        -0.025
+      ],
+      "scale": 0.34626200615595915,
+      "explode": 0.024285583923709227,
+      "aperture": 1,
+      "focus": 0.1161887754093518,
+      "frontGlass": 0.05221400543597483,
+      "panelLeft": -0.02914270070845107,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 320,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.04946694746956539,
+        -1.5537311211270914,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113646757439105,
+        -0.025
+      ],
+      "scale": 0.6665424875905626,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.01105779248485531,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 320,
+    "label": "about",
+    "scrollY": 774.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.04946694746956539,
+        -1.5537311211270914,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113646757439105,
+        -0.025
+      ],
+      "scale": 0.6665424875905626,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.01105779248485531,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 320,
+    "label": "craft",
+    "scrollY": 2880.800048828125,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.8960307989075286,
+      "position": [
+        -0.05300023767892958,
+        0.4601855124474609,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.8171267757596563,
+        -0.03
+      ],
+      "scale": 0.4126017856106173,
+      "explode": 0.991629808806216,
+      "aperture": 0.9,
+      "focus": 1.7920615978150571,
+      "frontGlass": 2.1320040889333645,
+      "panelLeft": -1.189955770567459,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 320,
+    "label": "contact",
+    "scrollY": 12060,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        0.27111708274351765,
+        -0.14447686646200578,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.35377629763402557,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 375,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.048515601397926794,
+        -1.4736170515518794,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6114893543262252,
+        -0.025
+      ],
+      "scale": 0.7853834201685873,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.010892682803862366,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 375,
+    "label": "about",
+    "scrollY": 774.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.048515601397926794,
+        -1.4736170515518794,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6114893543262252,
+        -0.025
+      ],
+      "scale": 0.7853834201685873,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.010892682803862366,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 375,
+    "label": "craft",
+    "scrollY": 2783.199951171875,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.8967713202345428,
+      "position": [
+        -0.051981059818996436,
+        0.46528169821331666,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.8172896904515994,
+        -0.03
+      ],
+      "scale": 0.48484707766368634,
+      "explode": 0.992017668040592,
+      "aperture": 0.9,
+      "focus": 1.7935426404690855,
+      "frontGlass": 2.1328379862872726,
+      "panelLeft": -1.1904212016487103,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 375,
+    "label": "contact",
+    "scrollY": 11279.2001953125,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        0.32819443589861536,
+        -0.24257844245472632,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.3979983348382788,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 430,
+    "label": "hero",
+    "scrollY": 0,
+    "act": "hero",
+    "opacity": "1",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.047564400481318936,
+        -1.4734819788967148,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113777568026441,
+        -0.025
+      ],
+      "scale": 0.8024365173399216,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011040456765096166,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 430,
+    "label": "about",
+    "scrollY": 774.4000244140625,
+    "act": "hidden",
+    "opacity": "0",
+    "pose": {
+      "act": "hero",
+      "progress": 0,
+      "position": [
+        -0.047564400481318936,
+        -1.4734819788967148,
+        0
+      ],
+      "rotation": [
+        0.08,
+        -0.6113777568026441,
+        -0.025
+      ],
+      "scale": 0.8024365173399216,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0.011040456765096166,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 430,
+    "label": "craft",
+    "scrollY": 2708,
+    "act": "craft",
+    "opacity": "1",
+    "pose": {
+      "act": "craft",
+      "progress": 0.8960307989075286,
+      "position": [
+        -0.050961794477236796,
+        0.4601855124474609,
+        0
+      ],
+      "rotation": [
+        0.13,
+        -0.8171267757596563,
+        -0.03
+      ],
+      "scale": 0.5693361837250063,
+      "explode": 0.991629808806216,
+      "aperture": 0.9,
+      "focus": 1.7920615978150571,
+      "frontGlass": 2.1320040889333645,
+      "panelLeft": -1.189955770567459,
+      "triangles": 115573,
+      "calls": 59
+    }
+  },
+  {
+    "width": 430,
+    "label": "contact",
+    "scrollY": 10760.7998046875,
+    "act": "contact",
+    "opacity": "1",
+    "pose": {
+      "act": "contact",
+      "progress": 1,
+      "position": [
+        0.3947845239949465,
+        -0.23508699131690597,
+        0
+      ],
+      "rotation": [
+        0.1,
+        -0.64,
+        -0.025
+      ],
+      "scale": 0.3979983348382788,
+      "explode": 0,
+      "aperture": 1,
+      "focus": 0,
+      "frontGlass": 0,
+      "panelLeft": 0,
+      "triangles": 115573,
+      "calls": 59
+    }
+  }
+]

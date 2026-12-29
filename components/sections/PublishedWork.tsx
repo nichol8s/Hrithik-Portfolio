@@ -1,0 +1,4 @@
+import { publishedArticles } from "@/data/articles";
+export function PublishedWork(){
+ return <section id="published" className="published-index" data-nav-theme="light"><div className="wrap"><div className="published-heading"><p className="editorial-label">06 / Develop — Words in the world</p><h2>Another way<br />to tell a story<span>.</span></h2><p>Selected published journalism / Pune Mirror</p></div><div>{publishedArticles.map(article=><article className="article-row" key={article.id}><span>{article.publishedDate}<small>{article.category}</small></span><div><h3><a href={article.url} target="_blank" rel="noopener noreferrer">{article.headline} ↗</a></h3><p>{article.summary}</p><p className="article-byline">Byline: {article.byline}. {article.authorshipNote}</p></div><a className="article-open" href={article.url} target="_blank" rel="noopener noreferrer">Read article ↗</a></article>)}</div></div></section>;
+}

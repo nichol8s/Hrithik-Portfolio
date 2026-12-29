@@ -1,0 +1,18 @@
+{
+  "public/media/portrait/hrithik-main.jpeg": {
+    "sha256": "d2c44846402d647fcf5c3c583d8d562de8e831c645af658af80ca6de244fba64",
+    "matches_phase6_backup": true
+  },
+  "public/media/brands/zuno-logo.jpeg": {
+    "sha256": "f233fb3ff119f4fd33937619c1cf93e0b8405bc96cb217ba848ae14e52ff24d7",
+    "matches_phase6_backup": true
+  },
+  "public/documents/hrithik-syam-cv.pdf": {
+    "sha256": "7be6f08c266736983de6e1e7ab93716e0f87b716e25497109ba77d5c4b291614",
+    "matches_phase6_backup": true
+  },
+  "public/models/cinema-camera.glb": {
+    "sha256": "2fabf3567c70f190149a24964d3c0e3b3efb4a99e38005cf7184afdca247a654",
+    "matches_phase6_backup": true
+  }
+}

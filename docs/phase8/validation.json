@@ -1,0 +1,28 @@
+{
+  "buildId": "UX8C3z7aaXNtEQju7_7Jy",
+  "preview": "http://localhost:3001",
+  "httpStatus": 200,
+  "cameraHeroServed": true,
+  "checks": {
+    "mediaSync": "passed",
+    "lint": "passed",
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "headedChromeRegression": {
+      "total": 18,
+      "expected": 18,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ok": true
+    },
+    "recordedDesktopAndMobileVisualReview": "completed"
+  },
+  "screenshots": 84,
+  "browserWarnings": 1,
+  "browserErrors": 0,
+  "physicalMobileTested": false,
+  "committed": false,
+  "pushed": false,
+  "deployed": false
+}

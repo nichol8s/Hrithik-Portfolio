@@ -1,0 +1,158 @@
+{
+  "generator": "scripts/blender/build_cinema_camera.py",
+  "blenderVersion": "5.3.1",
+  "opticalAxis": "+Z",
+  "units": "relative scene units",
+  "engineeringAccuracy": "Illustrative original mechanism, not an engineering model",
+  "assemblies": {
+    "body": {
+      "node": "body",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "panelLeft": {
+      "node": "panelLeft",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "panelRight": {
+      "node": "panelRight",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lensMount": {
+      "node": "lensMount",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "barrel": {
+      "node": "barrel",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "focus": {
+      "node": "focus",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "apertureRing": {
+      "node": "apertureRing",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "frontGlass": {
+      "node": "frontGlass",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "optics": {
+      "node": "optics",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "opticA": {
+      "node": "opticA",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "opticB": {
+      "node": "opticB",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "iris": {
+      "node": "iris",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sensor": {
+      "node": "sensor",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rear": {
+      "node": "rear",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "handle": {
+      "node": "handle",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "grip": {
+      "node": "grip",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "materials": [
+    "Anodized graphite",
+    "Burnt orange index",
+    "Ceramic black",
+    "Contacts",
+    "Etched ivory",
+    "Fine rubber grip",
+    "OLED dark",
+    "Optical coating",
+    "Sensor carrier ceramic",
+    "Sensor interference surface",
+    "Titanium machined edges"
+  ],
+  "meshCount": 59,
+  "triangles": 115573,
+  "bytes": 5068456,
+  "previews": [
+    "assembled.png",
+    "lens.png",
+    "exploded.png"
+  ]
+}

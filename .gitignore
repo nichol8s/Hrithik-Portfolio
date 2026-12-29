@@ -1,0 +1,30 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+*.log
+*.pem
+*.key
+.vercel/
+.venv-matting/
+.DS_Store
+Thumbs.db
+
+# Test artifacts, recordings & generated reports
+test-results/
+playwright-report/
+docs/**/recordings/
+docs/**/test-report/
+docs/**/after/
+docs/**/before/
+docs/**/iterations/
+docs/**/motion-review/
+docs/**/test-sources/
+docs/**/recovered-*.txt
+
+# Local backups & Blender autosaves
+backups/
+*.blend1
+*.zip

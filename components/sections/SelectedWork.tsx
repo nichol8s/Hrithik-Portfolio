@@ -1,0 +1,7 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { experiments } from "@/data/projects";
+export function SelectedWork(){
+ return <section id="work" className="selected-index" data-nav-theme="dark"><div className="wrap"><div className="capture-heading-layout"><div className="index-heading"><p className="editorial-label">05 / Capture — Independent & academic work</p><h2>Ideas in motion<span>.</span></h2><a className="quiet-action" href="#published">Published work ↗</a></div><div id="capture-camera-dock" className="capture-camera-dock" aria-label="Capture through the camera lens"/></div><div className="project-index">{experiments.map((project,i)=><article key={project.slug} className="project-row"><span className="project-number">0{i+1}</span><div>{project.media.feature?.kind==="image"&&<Image src={project.media.feature.src} alt={project.media.feature.alt} width={700} height={430} className="project-real-media" />}<p className="project-context">{project.status} / {project.role}</p><h3><Link href={`/work/${project.slug}`}>{project.title}<ArrowUpRight aria-hidden /></Link></h3><p className="project-description">{project.overview}</p>{project.subProjects&&<ul className="project-subindex">{project.subProjects.map(sub=><li key={sub.title}><strong>{sub.title}</strong><span>{sub.format}</span></li>)}</ul>}</div><Link className="project-open" href={`/work/${project.slug}`} aria-label={`View ${project.title}`}>View project ↗</Link></article>)}</div></div></section>;
+}
