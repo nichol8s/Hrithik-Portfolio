@@ -38,7 +38,6 @@ export const media = {
   metaByBrand: clientAssets.projects.metaClutch,
   zuno: fromList([]),
   kealps: fromList(clientAssets.projects.kealpsChristmas),
-  posters: fromList(clientAssets.projects.shotInReality),
   automotive: fromList(clientAssets.projects.automotive),
   academic: fromList(clientAssets.projects.academic),
   published: clientAssets.published,

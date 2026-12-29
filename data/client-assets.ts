@@ -47,7 +47,6 @@ export const clientAssets = {
     }
   },
   "projects": {
-    "shotInReality": [],
     "automotive": [],
     "academic": [],
     "metaClutch": {
@@ -73,7 +72,6 @@ export const clientAssets = {
   brands: { zunoLogo: MediaItem | null; metaClutchLogo: MediaItem | null };
   documents: { cv: DocumentItem | null };
   projects: {
-    shotInReality: MediaItem[];
     automotive: MediaItem[];
     academic: MediaItem[];
     metaClutch: Record<string, MediaItem[]>;

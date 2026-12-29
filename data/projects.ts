@@ -32,30 +32,6 @@ export type Project = {
 
 export const experiments: Project[] = [
   {
-    title: "Shot in Reality",
-    slug: "shot-in-reality",
-    category: "Automotive Culture / Motorsport / Brand Development",
-    status: "Independent brand concept",
-    role: "Brand concept development",
-    tagline: "Automotive Culture. Captured Frame by Frame.",
-    positioningNote:
-      "Proposed brand positioning: “India’s First Automotive & Motorsport Poster Brand” — exploratory positioning concept, not a verified market-first claim.",
-    overview:
-      "An independent automotive and motorsport poster brand concept focused on capturing machines, athletes and automotive culture through editorial visual storytelling.",
-    responsibilities: [
-      "Motorsport poster design",
-      "Automotive photography",
-      "Rider and athlete storytelling",
-      "Custom car culture",
-      "Motocross",
-      "Rally",
-      "Drift racing",
-      "Drag racing",
-      "Automotive editorial design",
-    ],
-    media: media.posters,
-  },
-  {
     title: "Automotive Creative Explorations",
     slug: "automotive-explorations",
     category: "Automotive Advertising / Creative Direction",

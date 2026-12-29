@@ -41,7 +41,6 @@ powershell -ExecutionPolicy Bypass -File scripts\open-client-assets.ps1
 
 Drop any number of images or videos into these folders — `npm run media:sync` picks up every valid file automatically:
 
-- **Shot in Reality:** `C:\collegeproject\hrithiks-portfolio\public\media\projects\shot-in-reality\` (posters 4:5 or 1600 × 2000)
 - **Automotive Explorations:** `C:\collegeproject\hrithiks-portfolio\public\media\projects\automotive\` (16:9 or 4:5)
 - **Academic Productions (`Safe on Paper?`, `BAJA 20`):** `C:\collegeproject\hrithiks-portfolio\public\media\projects\academic\` (16:9 MP4/WebP)
 - **Meta Clutch Brands:**

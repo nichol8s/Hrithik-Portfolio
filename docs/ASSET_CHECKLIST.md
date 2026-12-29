@@ -35,7 +35,6 @@ Both mandatory client assets are now supplied in `public/media/`, detected by `n
 | Authorized brand logos (BMC, Dainese, Orion, Moto Madness, AGV, Reise Moto) | SVG / WebP | `images/brands/` | `/work/meta-clutch` | Pending |
 | ZUNO brand identity showcases | WebP 16:9 | `media/zuno/` | `/work/zuno-media-management` | Pending |
 | KEALPS / Christmas at KEALPS authorized media | WebP 4:5, MP4 9:16 | `media/kealps/` | KEALPS feature & ZUNO case study | Pending |
-| Shot in Reality posters & concepts | WebP, 1600 × 2000 | `media/shot-in-reality/` | `/work/shot-in-reality` | Pending |
 | Automotive creative explorations | WebP, 1920 × 1080 | `media/automotive/` | `/work/automotive-explorations` | Pending |
 | Academic productions (`Safe on Paper?`, `BAJA 20`) | MP4 / WebP, 16:9 | `media/academic/` | `/work/academic-productions` | Pending |
 | Beyond the Brief photographs | WebP, 1600 × 1200 | `media/interests/` | Chapter 08 | Pending |

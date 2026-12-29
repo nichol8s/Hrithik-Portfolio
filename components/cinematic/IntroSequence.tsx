@@ -96,10 +96,14 @@ export function IntroSequence({ identity }: { identity: string }) {
       .to(q(".p10-cut-1"), { scaleY: 0, transformOrigin: "top center", duration: 0.18, ease: "power3.in" }, 0.34)
       .fromTo(q(".p10-cut-2"), { scaleY: 0 }, { scaleY: 1, duration: 0.2, ease: "power4.out" }, 0.18)
       .to(q(".p10-cut-2"), { scaleX: 0, transformOrigin: "right center", duration: 0.18, ease: "power3.in" }, 0.44)
+      .set(q(".p10-cut-3"), { visibility: "visible", opacity: 1 }, 0.3)
       .fromTo(q(".p10-cut-3"), { xPercent: -105 }, { xPercent: 0, duration: 0.22, ease: "power4.out" }, 0.3)
       .to(q(".p10-cut-3"), { xPercent: 105, duration: 0.2, ease: "power4.in" }, 0.52)
+      .set(q(".p10-cut-3"), { visibility: "hidden", opacity: 0 }, 0.74)
+      .set(q(".p10-cut-4"), { visibility: "visible", opacity: 1 }, 0.46)
       .fromTo(q(".p10-cut-4"), { clipPath: "inset(50% 0 50% 0)" }, { clipPath: "inset(0% 0 0% 0)", duration: 0.18, ease: "power4.out" }, 0.46)
-      .to(q(".p10-cut-4"), { opacity: 0, duration: 0.16, ease: "power2.in" }, 0.62);
+      .to(q(".p10-cut-4"), { opacity: 0, duration: 0.16, ease: "power2.in" }, 0.62)
+      .set(q(".p10-cuts"), { visibility: "hidden", opacity: 0 }, 0.8);
 
     // ------------------------------------------------------------------
     // 0.65–1.50s: CREATIVE RHYTHM — SEE. / THINK. / CREATE. / COMMUNICATE.
@@ -348,7 +352,7 @@ export function IntroSequence({ identity }: { identity: string }) {
       </div>
 
       {/* Stage 4: Optical-center signature title reveal (2.40–3.65s) */}
-      <div className="p10-signature">
+      <div className="p10-signature" aria-hidden={stage === "reduced" || undefined}>
         <div className="p10-sig-mask">
           <span className="p10-name-first">{firstName}</span>
         </div>

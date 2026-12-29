@@ -34,17 +34,14 @@ export default async function Study(props: Props) {
   const next = projects[(index + 1) % projects.length];
   const isZuno = project.slug === "zuno-media-management";
   const isMeta = project.slug === "meta-clutch";
-  const isSir = project.slug === "shot-in-reality";
-  const isDark = isZuno || isMeta || isSir;
-  const bg = isZuno ? "#121417" : isMeta ? "#141414" : isSir ? "#090909" : "#F1EEE7";
+  const isDark = isZuno || isMeta;
+  const bg = isZuno ? "#121417" : isMeta ? "#141414" : "#F1EEE7";
   const fg = isDark ? "#F2EEE5" : "#10120F";
   const muted = isDark ? "rgba(242,238,229,0.68)" : "rgba(16,18,15,0.62)";
   const line = isDark ? "rgba(242,238,229,0.14)" : "rgba(16,18,15,0.14)";
   const accent = isZuno
     ? "#BFFF2E"
     : isMeta
-    ? "#E6A34F"
-    : isSir
     ? "#E6A34F"
     : project.slug === "academic-productions"
     ? "#777269"
@@ -148,11 +145,6 @@ export default async function Study(props: Props) {
                 <div key={brand.name} className="pt-5" style={{ borderTop: `1px solid ${line}` }}>
                   <h3 className="display-h text-[1.6rem]" style={{ color: accent }}>{brand.name}</h3>
                   <p className="text-[0.94rem] mt-2" style={{ color: muted }}>{brand.focus.join(" · ")}</p>
-                  {brand.metrics && (
-                    <p className="meta-label mt-3" style={{ color: "#F4A340" }}>
-                      {brand.metrics.label}: {brand.metrics.items.join(" · ")}
-                    </p>
-                  )}
                 </div>
               ))}
             </div>

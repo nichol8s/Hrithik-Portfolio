@@ -55,7 +55,7 @@ test("six real agency brands, process controls, preserved routes, articles and a
  const pop=page.waitForEvent("popup");await page.locator("#contact").getByRole("link",{name:/View CV/}).click();const pdf=await pop;expect(pdf.url()).toContain("/documents/hrithik-syam-cv.pdf");await pdf.close();
  const dl=page.waitForEvent("download");await page.locator("#contact").getByRole("link",{name:/Download CV/}).click();const download=await dl;expect(download.suggestedFilename()).toBe("Hrithik-Syam-CV.pdf");expect(await download.failure()).toBeNull();
  expect(await page.locator(".article-row h3 a").evaluateAll(es=>es.map(e=>(e as HTMLAnchorElement).href))).toEqual(["https://punemirror.com/automobile/ferrari-hc25-one-off-f8-spider-special-project/","https://punemirror.com/news/honda-cb1000-hornet-sp-recall-india-fuel-hose-engine-oil-issue/"]);
- const routes=await page.locator('a[href^="/work/"]').evaluateAll(es=>[...new Set(es.map(e=>e.getAttribute("href")!))]);expect(routes).toHaveLength(5);
+ const routes=await page.locator('a[href^="/work/"]').evaluateAll(es=>[...new Set(es.map(e=>e.getAttribute("href")!))]);expect(routes).toHaveLength(4);
  for(const route of routes){await page.goto(route);await expect(page.locator(".study-page h1")).toBeVisible();await expect(page.locator(".first-frame")).toHaveCount(0);}
  await page.getByRole("link",{name:/Return to portfolio/}).click();await page.waitForTimeout(700);await expect(page.locator(".first-frame")).toHaveCount(0);
 });

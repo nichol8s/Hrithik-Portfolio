@@ -65,7 +65,6 @@ const manifest = {
     cv: cvEntry,
   },
   projects: {
-    shotInReality: scanDir("projects/shot-in-reality"),
     automotive: scanDir("projects/automotive"),
     academic: scanDir("projects/academic"),
     metaClutch: {
@@ -106,7 +105,6 @@ export const clientAssets = ${JSON.stringify(manifest, null, 2)} as {
   brands: { zunoLogo: MediaItem | null; metaClutchLogo: MediaItem | null };
   documents: { cv: DocumentItem | null };
   projects: {
-    shotInReality: MediaItem[];
     automotive: MediaItem[];
     academic: MediaItem[];
     metaClutch: Record<string, MediaItem[]>;

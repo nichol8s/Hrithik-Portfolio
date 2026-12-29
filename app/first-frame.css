@@ -10,6 +10,8 @@ html[data-intro] .first-frame.p10-intro {
   z-index: 240 !important;
   overflow: hidden;
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   background: transparent;
   pointer-events: auto;
@@ -77,11 +79,15 @@ html[data-intro] .camera-narrative-stage {
   bottom: 18%;
   height: 34%;
   background: #3d4832;
+  visibility: hidden;
+  opacity: 0;
 }
 .p10-cut-4 {
   inset: 14% 12%;
   background: #1b1f18;
   border: 1px solid rgba(232, 165, 75, 0.35);
+  visibility: hidden;
+  opacity: 0;
 }
 
 /* Stage 2: Creative rhythm — SEE. / THINK. / CREATE. / COMMUNICATE. */
@@ -95,6 +101,8 @@ html[data-intro] .camera-narrative-stage {
   position: absolute;
   inset: 0;
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   visibility: hidden;
   opacity: 0;
@@ -137,6 +145,8 @@ html[data-intro] .camera-narrative-stage {
   inset: 0;
   z-index: 10;
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   visibility: hidden;
   opacity: 0;
@@ -181,6 +191,7 @@ html[data-intro] .camera-narrative-stage {
 
 /* Stage 4: Optical-center signature title reveal */
 .p10-signature {
+  grid-area: 1 / 1;
   position: relative;
   z-index: 14;
   display: flex;
@@ -237,15 +248,31 @@ html[data-intro] .camera-narrative-stage {
 }
 
 /* Reduced-motion clean centered alternative */
+.p10-intro[data-stage="reduced"] .p10-cuts,
+.p10-intro[data-stage="reduced"] .p10-beats,
+.p10-intro[data-stage="reduced"] .p10-converge,
+.p10-intro[data-stage="reduced"] .p10-signature,
+.p10-intro[data-stage="reduced"] .p10-shutter {
+  display: none;
+}
 .p10-reduced-title {
+  grid-area: 1 / 1;
   position: relative;
   z-index: 16;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  width: 100%;
+  max-width: 1200px;
   padding-inline: 24px;
+  margin: 0;
 }
 .p10-reduced-name {
   display: flex;
   flex-direction: column;
+  align-items: center;
   font-family: var(--display), "Space Grotesk", sans-serif;
   font-weight: 700;
   font-size: clamp(3rem, 10vw, 7.6rem);
@@ -257,7 +284,7 @@ html[data-intro] .camera-narrative-stage {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: rgba(241, 238, 229, 0.78);
-  margin-top: 18px;
+  margin: 18px 0 0;
 }
 
 /* Stage 5: Split editorial shutter reveal into preloaded homepage */

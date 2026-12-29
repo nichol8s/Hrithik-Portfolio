@@ -4,7 +4,6 @@ export type BrandContribution = {
   name: string;
   focus: string[];
   note?: string;
-  metrics?: { label: string; items: string[] };
 };
 
 export const meta = {
@@ -42,10 +41,6 @@ export const meta = {
         "Product-focused video editing",
         "Creative campaign communication",
       ],
-      metrics: {
-        label: "Selected project output",
-        items: ["10 reels", "25 posts", "30 stories"],
-      },
     },
     {
       name: "Orion Motors",
@@ -86,8 +81,6 @@ export const meta = {
     "AGV",
     "Reise Moto",
   ],
-  contribution:
-    "Dainese India selected project output: 10 reels, 25 posts and 30 stories.",
   media: media.meta,
 };
 
